@@ -1,0 +1,49 @@
+
+/*cabeçalho*/
+header {
+    background-color: black;/*cor de fundo*/
+    color: aliceblue;/*cor da fonte*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;/*fonte*/
+    font-size: 1.3rem;/*tamanho da fonte*/
+    padding-left: 1%;/*espaçamento interno*/
+    padding-top: 1%;/*espaçamento interno*/
+    padding-bottom: 0.5%;/*espaçamento interno*/
+}
+/*cor de fundo da página*/
+body {
+    background-color: rgb(24, 158, 199);/*cor de fundo da página*/
+}
+/*corpo*/
+section {
+    background-color: white;/*cor de fundo do corpo*/
+    font-family: Arial, Helvetica, sans-serif;/*fonte*/
+    text-align: justify;/*alinhamento do texto*/
+    width: 50%;/*largura do corpo*/
+    margin: 0 auto;/*centralizar o corpo*/
+    padding: 1%;/*espaçamento interno*/
+    box-shadow: 0.5px 0.5px 5px black;/*sombra*/
+    font-size: 1.6rem;/*tamanho da fonte*/
+    
+    
+}
+/*botão enviar*/
+input[type="submit"]{
+    background-color: rgb(17, 50, 197);/*cor de fundo*/
+    color: aliceblue;/*cor da fonte*/
+    padding: 10px;/*espaçamento interno*/
+    width: 98%;/*largura do botão*/
+    border: none;/*sem borda*/
+    border-radius: 4px;/*bordas arredondadas*/
+    cursor: pointer;/*cursor de mãozinha*/
+    font-size: 1.5rem;/*tamanho da fonte*/
+    transition: background-color 0.3s ease;/*transição suave*/
+    margin: 2% auto;/*centralizar o botão*/
+
+}
+/*botão enviar mudar de cor*/
+input[type="submit"]:hover {
+    background-color: blueviolet;
+    transition: background-color 0.3s ease;
+}
+
+
